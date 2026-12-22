@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "DeshWallet",
+    "slug": "deshwallet",
+    "version": "1.0.0",
+    "owner": "monir3322s-team",
+    "android": {
+      "package": "com.monirmk2217.deshwallet"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "আপনার বর্তমান পূর্ণ projectId এখানে বসান"
+      }
+    }
+  }
+}
